@@ -1,0 +1,6 @@
+{
+  "name": "NOIRÉ | نوآره",
+  "description": "فروشگاه تخصصی و لوکس اکسسوری نوآره (NOIRÉ) با طراحی مدرن، پشتیبانی کامل از زبان فارسی، سبد خرید ماندگار و پنل مدیریت یکپارچه.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
